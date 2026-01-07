@@ -1,0 +1,13 @@
+--atlas -f rgba8888 -z auto
+block_debris0.png
+block_debris1.png
+block_debris2.png
+blockq1_0.png
+blockq1_1.png
+blockq1_2.png
+blockq1_used.png
+blockq2_used.png
+blockq_0.png
+blockq_1.png
+blockq_2.png
+blockq_used.png

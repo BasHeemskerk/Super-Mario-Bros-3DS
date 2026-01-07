@@ -1,0 +1,4 @@
+--atlas -f rgba8888 -z auto
+brick1.png
+brick2.png
+brickred.png
